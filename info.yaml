@@ -1,6 +1,6 @@
 # Tiny Tapeout project information
 project:
-  title:        "UPAITA"      # Project title
+  title:        "tt_um_ita_upa_morse"      # Project title
   author:       "Diego Ortega"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Mostrar ITA UPA en un display de 7 segementos y lo trasmite en morse"      # One line description of what your project does
