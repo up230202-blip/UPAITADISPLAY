@@ -49,7 +49,7 @@ async def test_morse_y_display(dut):
     await FallingEdge(dut.clk)
 
     dut._log.info("Revisando el mensaje completo, dos vueltas")
-       for vuelta in range(2):
+    for vuelta in range(2):
         for idx in range(60):
             valor = int(dut.uo_out.value)
             morse = (valor >> 7) & 1
@@ -60,8 +60,8 @@ async def test_morse_y_display(dut):
 
             assert morse == int(MORSE[idx]), f"Morse mal en idx={idx}"
             assert seg == SEG[letra(idx)], f"Letra mal en idx={idx}"
-            assert leds == esperadoleds, f"LEDs mal en idx={idx}"
+            assert leds == esperado_leds, f"LEDs mal en idx={idx}"
 
             # Avanzar una unidad (4 ciclos de reloj)
-            for  in range(4):
+            for _ in range(4):
                 await FallingEdge(dut.clk)
